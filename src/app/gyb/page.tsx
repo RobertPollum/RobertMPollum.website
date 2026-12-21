@@ -2,18 +2,18 @@ import Link from 'next/link'
 import styles from '../about/about.module.css'
 
 export const metadata = {
-  title: 'GYB Pollum — Personal Gmail Backup',
+  title: 'Got Your Back Pollum — Personal Gmail Backup',
 }
 
 export default function GybPage() {
   return (
     <main className={styles.container}>
-      <h1 className={styles.title}>GYB Pollum</h1>
+      <h1 className={styles.title}>Got Your Back Pollum</h1>
 
       <section className={styles.section}>
         <h2>What it is</h2>
         <p>
-          GYB Pollum is a private, non-commercial setup of the open-source{' '}
+          Got Your Back Pollum is a private, non-commercial setup of the open-source{' '}
           <a
             href="https://github.com/GAM-team/got-your-back"
             target="_blank"

@@ -2,18 +2,18 @@ import Link from 'next/link'
 import styles from '../../about/about.module.css'
 
 export const metadata = {
-  title: 'GYB Pollum — Privacy Policy',
+  title: 'Got Your Back Pollum — Privacy Policy',
 }
 
 export default function GybPrivacyPage() {
   return (
     <main className={styles.container}>
-      <h1 className={styles.title}>GYB Pollum Privacy Policy</h1>
+      <h1 className={styles.title}>Got Your Back Pollum Privacy Policy</h1>
 
       <section className={styles.section}>
         <p>Last updated: December 21, 2026</p>
         <p>
-          This policy covers <Link href="/gyb/">GYB Pollum</Link>, a private
+          This policy covers <Link href="/gyb/">Got Your Back Pollum</Link>, a private
           Gmail backup setup used only by members of the Pollum household.
         </p>
       </section>
@@ -22,7 +22,7 @@ export default function GybPrivacyPage() {
         <h2>Data accessed</h2>
         <p>
           With the account owner&apos;s explicit consent through Google&apos;s
-          sign-in screen, GYB Pollum reads the email messages and labels in
+          sign-in screen, Got Your Back Pollum reads the email messages and labels in
           that person&apos;s Gmail account so they can be copied into a backup.
           When the owner asks for a restore, it can also write messages back
           into their own account.
@@ -54,7 +54,7 @@ export default function GybPrivacyPage() {
       <section className={styles.section}>
         <h2>Google API Services User Data Policy</h2>
         <p>
-          GYB Pollum&apos;s use of information received from Google APIs
+          Got Your Back Pollum&apos;s use of information received from Google APIs
           adheres to the{' '}
           <a
             href="https://developers.google.com/terms/api-services-user-data-policy"
@@ -70,7 +70,7 @@ export default function GybPrivacyPage() {
       <section className={styles.section}>
         <h2>Revoking access and deleting data</h2>
         <p>
-          You can revoke GYB Pollum&apos;s access at any time from your{' '}
+          You can revoke Got Your Back Pollum&apos;s access at any time from your{' '}
           <a
             href="https://myaccount.google.com/connections"
             target="_blank"
@@ -86,7 +86,7 @@ export default function GybPrivacyPage() {
         <h2>Contact</h2>
         <p>
           Questions about this policy go to the support email shown on the
-          Google sign-in screen for GYB Pollum.
+          Google sign-in screen for Got Your Back Pollum.
         </p>
       </section>
     </main>
